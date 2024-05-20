@@ -2,9 +2,8 @@ Course 4 Portfolio Project Reflection
 After all of your hard work implementing your first portfolio project, take at least 30 minutes to reflect on all that you accomplished and learned through doing this project.
 
 You can record your reflections in two different ways:
-
-(Recommended) Record your reflections in a [GitHub Wiki pageLinks to an external site.](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages) on your project's repo where you can add screenshots and relevant code snippets. After you are done, add a link to the Wiki page that you created to your Progress Tracker report for tonight.
-(Less Optimal) Record your reflections directly into your Progress Tracker report for tonight.
+* (Recommended) Record your reflections in a [GitHub Wiki pageLinks to an external site.](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages) on your project's repo where you can add screenshots and relevant code snippets. After you are done, add a link to the Wiki page that you created to your Progress Tracker report for tonight.
+* (Less Optimal) Record your reflections directly into your Progress Tracker report for tonight.
 Using a GitHub Wiki as your reflections medium could help you:
 
 Exercise your project documentation skills.
