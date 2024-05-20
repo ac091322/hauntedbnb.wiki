@@ -7,7 +7,7 @@ You can record your reflections in two different ways:
 
 Using a GitHub Wiki as your reflections medium could help you:
 * Exercise your project documentation skills.
-* * Have an easier time recalling what you accomplished through the screenshots and code snippets that you add to the GitHub Wiki. There's a good chance that employers may ask you about your projects.
+* Have an easier time recalling what you accomplished through the screenshots and code snippets that you add to the GitHub Wiki. There's a good chance that employers may ask you about your projects.
 * Have some talking points about your portfolio project for potential employers in the same place as your portfolio project.
 
 Reflection Prompts
